@@ -4,7 +4,8 @@ Two static websites (plain HTML, no build step).
 
 - `banking-rc/` : Banking RC Mastery
 - `sbi-po-english/` : SBI PO English Mastery
-- `index.html` : home page linking both
+- `index.html` : home page with rotating motivational quotes, exam countdown, focus timer and a "where is my time going" tracker
+- `assets/quotes.js` : shared quote list (also shown as a strip on both study sites)
 
 ## Host free on GitHub Pages
 1. Create a new repository and upload everything in this folder.
