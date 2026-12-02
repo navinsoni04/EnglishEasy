@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Banking RC Mastery</title>
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f7f9f6;--card:#fff;--tx:#1b2a24;--mu:#5a6b63;--ac:#0d6b4f;--ac2:#e3f2ec;--bd:#d9e3dd;--ok:#1b7f4b;--bad:#b3261e}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101815;--card:#18231f;--tx:#e6efea;--mu:#9bb0a6;--ac:#5fd0a3;--ac2:#1d3029;--bd:#2b4038;--ok:#4cc38a;--bad:#ff8a80}}
+:root[data-theme="dark"]{--bg:#101815;--card:#18231f;--tx:#e6efea;--mu:#9bb0a6;--ac:#5fd0a3;--ac2:#1d3029;--bd:#2b4038;--ok:#4cc38a;--bad:#ff8a80}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 Georgia,"Times New Roman",serif}
+header{padding:28px 18px 14px;max-width:860px;margin:auto}
+h1{margin:0 0 4px;font-size:1.7rem}h2{font-size:1.2rem;margin:22px 0 8px}p{margin:6px 0}
+.sub,.note{color:var(--mu);font-family:system-ui,sans-serif;font-size:.88rem}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:5;border-bottom:1px solid var(--bd);display:flex;gap:6px;overflow-x:auto;padding:8px 14px;font-family:system-ui,sans-serif}
+nav button{border:1px solid var(--bd);background:var(--card);color:var(--tx);padding:7px 13px;border-radius:20px;cursor:pointer;white-space:nowrap;font-size:.9rem}
+nav button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+main{max-width:860px;margin:auto;padding:6px 18px 50px}
+section{display:none}section.on{display:block}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px 16px;margin:10px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-family:system-ui,sans-serif;font-size:.9rem}
+th,td{border:1px solid var(--bd);padding:7px 9px;text-align:left;vertical-align:top}th{background:var(--ac2)}
+.tag{display:inline-block;background:var(--ac2);color:var(--ac);border-radius:6px;padding:1px 8px;font:600 .75rem system-ui,sans-serif}
+.btn{background:var(--ac);color:#fff;border:0;border-radius:8px;padding:9px 16px;cursor:pointer;font:600 .92rem system-ui,sans-serif;margin:4px 6px 4px 0}
+.btn.alt{background:var(--ac2);color:var(--ac)}
+.opt{display:block;width:100%;text-align:left;background:var(--card);color:var(--tx);border:1px solid var(--bd);border-radius:8px;padding:9px 12px;margin:6px 0;cursor:pointer;font:inherit}
+.opt.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 15%,var(--card))}
+.opt.bad{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 15%,var(--card))}
+.exp{font-family:system-ui,sans-serif;font-size:.9rem;color:var(--mu);margin-top:8px}
+.pass{border-left:4px solid var(--ac);background:var(--card);padding:12px 16px;border-radius:8px;margin:10px 0}
+.timer{font:700 1.1rem system-ui,sans-serif;color:var(--ac)}
+select{padding:7px;border-radius:8px;border:1px solid var(--bd);background:var(--card);color:var(--tx)}
+label.ck{display:flex;gap:8px;font-family:system-ui,sans-serif;font-size:.92rem;margin:5px 0}
+.bar{height:8px;background:var(--ac2);border-radius:8px;overflow:hidden}.bar i{display:block;height:100%;background:var(--ac)}
+textarea,input[type=text]{width:100%;padding:9px;border-radius:8px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font:inherit;margin:4px 0}
+.entry{position:relative}.entry .x{position:absolute;right:10px;top:8px;background:none;border:0;color:var(--bad);cursor:pointer;font-size:1rem}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;font-family:system-ui,sans-serif}.cal div{text-align:center;font-size:.72rem;color:var(--mu)}.cal button{aspect-ratio:1;border:1px solid var(--bd);border-radius:8px;background:var(--card);color:var(--tx);cursor:pointer;font:600 .8rem system-ui,sans-serif}.cal button.d{background:var(--ac);color:#fff;border-color:var(--ac)}.cal button.t{outline:2px solid var(--ac);outline-offset:1px}
+.big{font:700 1.9rem system-ui,sans-serif;color:var(--ac);line-height:1.1}
+details{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:10px 14px;margin:8px 0}summary{cursor:pointer;font-weight:700}details ul{padding-left:20px;margin:8px 0}
+ol.st{padding-left:20px}ol.st li{margin:7px 0}
+</style></head><body>
+<header><h1>Banking RC Mastery</h1>
+<div class="sub">Reading Comprehension for SBI, IBPS, RBI and other banking exams</div></header>
+<nav id="nav"></nav>
+<main>
+
+<section id="method">
+<h2>The 4-step RC method</h2>
+<div class="grid">
+<div class="card"><span class="tag">Step 1</span><p><b>Skim for the theme.</b> Read the first and last lines of each paragraph. Note the topic and the author’s stance in about 30 seconds.</p></div>
+<div class="card"><span class="tag">Step 2</span><p><b>Scan the questions.</b> Mark which ask for detail, inference, vocabulary or tone, so you read with a purpose.</p></div>
+<div class="card"><span class="tag">Step 3</span><p><b>Read actively.</b> Mark contrast words (however, yet, but), because the author’s real point usually follows them.</p></div>
+<div class="card"><span class="tag">Step 4</span><p><b>Eliminate, then confirm.</b> Remove options that are extreme, out of scope or reversed, then verify the survivor against a specific line.</p></div>
+</div>
+<h2>Why options go wrong</h2>
+<div class="card"><p><b>Extreme words</b> (always, never, only, completely) are usually wrong. <b>Out of scope</b> options sound right but are not in the passage. <b>Reversed</b> options flip the author’s meaning. <b>Half-true</b> options start correct and end wrong.</p></div>
+<p class="note">Prelims RC is shorter and faster, while Mains passages are longer and often on economy, banking and policy. Exact pattern can change, so check the latest official notification.</p>
+</section>
+
+<section id="types">
+<h2>Question types and how to solve them</h2>
+<div class="wrap"><table>
+<tr><th>Type</th><th>Approach</th></tr>
+<tr><td>Main idea / title</td><td>Match the author’s overall argument, not one paragraph. Reject options that are too narrow or too broad.</td></tr>
+<tr><td>Detail / factual</td><td>Find the exact line. Do not answer from general knowledge.</td></tr>
+<tr><td>Inference</td><td>Choose what must logically follow. Avoid answers that need extra assumptions.</td></tr>
+<tr><td>Vocabulary in context</td><td>Substitute each option into the sentence and pick the one that fits the context, not the common meaning.</td></tr>
+<tr><td>Tone / attitude</td><td>Look at adjectives and contrast words. Balanced writers present both sides.</td></tr>
+<tr><td>True / not true / except</td><td>Read the stem twice. Verify each option against the text.</td></tr>
+<tr><td>Statement-based</td><td>Test each statement on its own: stated, implied or unsupported.</td></tr>
+</table></div>
+<h2>Tone words</h2>
+<div class="grid">
+<div class="card"><b>Neutral</b><p>analytical, objective, balanced, descriptive, informative</p></div>
+<div class="card"><b>Positive</b><p>optimistic, appreciative, supportive, enthusiastic, hopeful</p></div>
+<div class="card"><b>Negative</b><p>critical, sceptical, pessimistic, cautionary, dismissive</p></div>
+</div>
+</section>
+
+<section id="practice" class="on">
+<h2>Timed practice</h2>
+<p class="note">Original passages on banking themes, written in the style of exam RCs. They are not verbatim past papers.</p>
+<p>Passage: <select id="psel"></select> <button class="btn" onclick="startP()">Start</button> <span class="timer" id="tm"></span> <span class="note" id="best"></span></p>
+<div id="pbox"></div>
+</section>
+
+<section id="habit">
+<h2>Daily reading routine</h2>
+<div class="bar"><i id="pbar" style="width:0"></i></div><p class="note" id="ptxt"></p>
+<div id="pl"></div>
+<p><button class="btn alt" onclick="resetPlan()">Reset</button></p>
+<h2>Good sources</h2>
+<div class="card"><p>Editorials in The Hindu, Indian Express and Business Standard; RBI and PIB press releases for banking language; Mint or Economic Times for finance topics. Read one editorial a day and summarise it in two lines.</p></div>
+</section>
+<section id="start">
+<h2>Shuruat kaise karein</h2>
+<p class="note">Pehle 2 hafte ka maqsad speed nahi, samajh banana hai. Jaldi karoge to har cheez adhoori rahegi.</p>
+<div class="card"><ol class="st">
+<li><b>Roz ka fixed time rakho.</b> 45–60 minute kaafi hain: 20 min editorial, 10 min RC, 10 min vocabulary, 5 min notebook. Time wahi rakho jo rozana nibha sako.</li>
+<li><b>Chhote aur aasan se shuru karo.</b> Pehle hafte 150–200 words ke chhote articles ya short RC passages lo. Bade editorial abhi nahi.</li>
+<li><b>Pehle samajh, phir speed.</b> Timer pehle 2 hafte mat lagao. Dhyan sirf is par ho ki author kya keh raha hai.</li>
+<li><b>Ek notebook banao.</b> Isi site ka Editorial Notebook use kar sakte ho. Roz summary, tone aur 3–5 words likho.</li>
+<li><b>Roz tick karo.</b> Consistency tab me aaj ka din mark karo. Streak tootne na do.</li>
+</ol></div>
+<h2>Level badhane ki seedhi</h2>
+<div class="wrap"><table><tr><th>Hafta</th><th>Kya padhna hai</th><th>Time limit</th></tr>
+<tr><td>1</td><td>150–200 words ke chhote articles, aasan RC</td><td>Koi nahi</td></tr>
+<tr><td>2</td><td>300–400 words ke passages</td><td>Koi nahi, bas note karo kitna laga</td></tr>
+<tr><td>3</td><td>Poora editorial + RC</td><td>RC 8 min</td></tr>
+<tr><td>4+</td><td>Banking/economy editorial + mock RC</td><td>RC 5–6 min</td></tr></table></div>
+<h2>Agar editorial samajh na aaye</h2>
+<p class="note">Ye bilkul normal hai, shuru me sabko hota hai. Ye cheezein try karo:</p>
+<details open><summary>1. Paragraph-paragraph padho</summary><ul><li>Ek paragraph padho, ruko, aur ek line me likho ki “ye kya keh raha hai?”</li><li>Agar line nahi likh paye, wahi paragraph dobara padho, aage mat badho.</li></ul></details>
+<details><summary>2. Lambe sentence todo</summary><ul><li>Subject, verb aur object dhundho. Baaki sab extra detail hai.</li><li>Commas, which, that, although jaise words par sentence ke tukde kar lo aur har tukde ka matlab alag se samjho.</li><li>This, it, they, such jaise words kis cheez ke liye aaye hain, wo pakdo.</li></ul></details>
+<details><summary>3. Naye words ka kya karein</summary><ul><li>Pehle context se guess lagao: sentence positive baat kar raha hai ya negative?</li><li>Har word ka meaning mat dhundho. Sirf wo dekho jo baar-baar aaye ya jiske bina sentence samajh na aaye.</li><li>Ek editorial me 5 se zyada words dictionary me mat dekho, warna padhne ka flow toot jata hai.</li></ul></details>
+<details><summary>4. Topic ka background samjho</summary><ul><li>Agar topic hi nahi pata (jaise repo rate, NPA, fiscal deficit), to 2 minute me uska simple meaning dekh lo, phir dobara padho.</li><li>Banking aur economy ke basic terms ek alag page me likhte jao.</li></ul></details>
+<details><summary>5. Pehle Hindi me samjho</summary><ul><li>Same topic ka Hindi me chhota article ya video summary pehle dekh lo.</li><li>Uske baad English editorial padho. Ab idea pata hoga to English aasan lagegi.</li></ul></details>
+<details><summary>6. Doosre din dobara padho</summary><ul><li>Jo editorial kal samajh nahi aaya, use agle din dobara padho. Aksar aadha apne aap clear ho jata hai.</li></ul></details>
+<details><summary>7. Kab chhod dein</summary><ul><li>Ek editorial par 15 minute se zyada mat lagao. Nahi samajh aaya to chhodo aur chhota aur aasan wala chuno.</li><li>Ek mushkil editorial se zyada fayda 3 aasan editorials se hota hai.</li></ul></details>
+<div class="card"><b>Yaad rakho:</b> samajh na aana is baat ka sabut nahi ki aap kamzor ho. Ye batata hai ki abhi level thoda upar hai. Level neeche karo, aur roz padho, 3–4 hafte me fark dikhega.</div>
+<p><button class="btn" onclick="show('editorial')">Editorial notebook kholo</button><button class="btn alt" onclick="show('streak')">Consistency tracker kholo</button></p>
+</section>
+
+<section id="editorial">
+<h2>Editorial kaise padhein (20–25 min)</h2>
+<div class="card"><ol class="st">
+<li><b>Chuno (1 min):</b> economy, banking, policy ya technology ka editorial.</li>
+<li><b>Skim (3 min):</b> headline, phir har paragraph ki pehli aur aakhri line.</li>
+<li><b>Poora padho (8–10 min):</b> ruk-ruk ke nahi. However, but, yet, despite ke baad ki line underline karo.</li>
+<li><b>Do line summary (3 min):</b> “Author kehta hai ki ___, kyunki ___.” Likh nahi paye to dobara padho.</li>
+<li><b>Vocabulary (3 min):</b> sirf 3–5 naye words, sentence ke saath.</li>
+<li><b>Tone (1 min):</b> critical, supportive ya balanced?</li>
+</ol></div>
+<h2>Meri Editorial Notebook</h2>
+<div class="card">
+<input type="text" id="ed-t" placeholder="Editorial ka title / source">
+<textarea id="ed-s" rows="3" placeholder="Do line summary…"></textarea>
+<p><select id="ed-tone"><option>Balanced</option><option>Critical</option><option>Supportive</option><option>Cautionary</option><option>Neutral</option></select></p>
+<input type="text" id="ed-w" placeholder="Naye words (comma se alag karo)">
+<button class="btn" onclick="addEd()">Save</button>
+</div>
+<div id="ed-list"></div>
+<p class="note">Ye sirf aapke browser me save hota hai.</p>
+</section>
+
+<section id="fast">
+<h2>RC 5 minute me solve karne ke steps</h2>
+<div class="wrap"><table><tr><th>Kaam</th><th>Time</th></tr><tr><td>Questions scan</td><td>30 sec</td></tr><tr><td>Passage skim</td><td>60–75 sec</td></tr><tr><td>Questions solve</td><td>3 min</td></tr></table></div>
+<div class="card"><ol class="st">
+<li><b>Questions pehle padho:</b> sirf question, options nahi. Type pehchano: detail, inference, vocab ya tone.</li>
+<li><b>Passage skim karo:</b> pehla paragraph dhyan se, baaki ki pehli line aur contrast words, aakhri paragraph me conclusion.</li>
+<li><b>Easy pehle:</b> vocabulary aur direct detail. Main idea aur inference baad me.</li>
+<li><b>Line dhundho:</b> jawab ke liye passage ki exact line. General knowledge se nahi.</li>
+<li><b>Elimination:</b> extreme words, out of scope, reverse, half-true options hatao.</li>
+<li><b>Atko mat:</b> 40 sec me nahi mila to mark karke aage badho. Negative marking hoti hai.</li>
+</ol></div>
+<h2>4-week speed plan</h2>
+<div class="bar"><i id="wbar" style="width:0"></i></div><p class="note" id="wtxt"></p>
+<div id="wk"></div>
+<p><button class="btn alt" onclick="resetWk()">Reset</button></p>
+<p class="note">Speed practice se aati hai, trick se nahi. Galat answers ka review sabse zyada kaam ka hai.</p>
+</section>
+
+<section id="tips">
+<h2>Meri Tips</h2>
+<div class="card">
+<p><select id="tp-c"><option>RC</option><option>Editorial</option><option>Vocabulary</option><option>Exam day</option><option>Mistakes</option></select></p>
+<textarea id="tp-t" rows="3" placeholder="Apni tip yahan likho (jaise: ‘However ke baad wali line hamesha mark karo’)…"></textarea>
+<button class="btn" onclick="addTip()">Add tip</button>
+</div>
+<div id="tp-list"></div>
+<p class="note">Tips aapke browser me save hoti hain. Doosre device par nahi dikhengi.</p>
+</section>
+<section id="streak">
+<h2>Consistency tracker</h2>
+<div class="grid">
+<div class="card"><div class="big" id="s-now">0</div><div class="note">Current streak (din)</div></div>
+<div class="card"><div class="big" id="s-best">0</div><div class="note">Longest streak</div></div>
+<div class="card"><div class="big" id="s-tot">0</div><div class="note">Total din practice</div></div>
+</div>
+<div class="card"><p><b>Din complete ka rule:</b> kam se kam 1 RC solve karo + 1 editorial padho. Dono ho gaye to aaj ko tick karo.</p>
+<button class="btn" id="s-btn" onclick="togDay(key(new Date()))">Aaj complete ✓</button>
+<p id="s-msg" class="note"></p></div>
+<h2>Last 5 hafte</h2>
+<div class="cal" id="cal"></div>
+<p class="note">Kisi bhi din par tap karke tick ya untick kar sakte ho. Highlighted border aaj ka din hai. Data sirf is browser me save hota hai.</p>
+<p><button class="btn alt" onclick="resetDays()">Reset tracker</button></p>
+</section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const tabs=[["start","Start Here"],["practice","Practice"],["method","Method"],["types","Question Types"],["editorial","Editorial"],["fast","5-Min RC"],["tips","My Tips"],["streak","Consistency"],["habit","Routine"]];
+$("nav").innerHTML=tabs.map(t=>`<button data-t="${t[0]}">${t[1]}</button>`).join("");
+function show(t){document.querySelectorAll("section").forEach(s=>s.classList.toggle("on",s.id===t));document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("on",b.dataset.t===t));window.scrollTo(0,0)}
+$("nav").onclick=e=>{if(e.target.dataset.t)show(e.target.dataset.t)};show("start");
+function lsGet(k){try{return localStorage.getItem(k)}catch(e){return null}}
+function lsSet(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+
+const PS=[
+{t:"MSME credit and guarantees",x:"Small businesses are often called the backbone of the economy, yet they remain chronically underserved by formal lenders. Banks hesitate to lend to them because such firms rarely maintain audited records or hold assets that can serve as collateral. As a result, many entrepreneurs turn to informal moneylenders who charge steep interest rates, trapping them in cycles of debt. Credit guarantee schemes attempt to bridge this gap by promising to compensate lenders for a portion of any default. Critics, however, caution that such schemes may weaken lending discipline, since banks bear less of the loss. Supporters counter that without guarantees, viable businesses would simply never receive credit. The evidence suggests that outcomes depend heavily on how carefully a scheme is designed and monitored.",
+q:[["What is the main idea of the passage?",["Informal lenders are better than banks","Guarantee schemes can widen credit access, but their success depends on design and monitoring","Small businesses should avoid borrowing","Banks should stop lending to small firms"],1,"The last sentence sums up the author’s balanced conclusion."],
+["Why do banks hesitate to lend to small firms?",["High interest rates","Government restrictions","Lack of audited records and collateral","Too many guarantee schemes"],2,"Stated in the second sentence."],
+["Which is closest in meaning to “chronically”?",["Occasionally","Persistently","Recently","Rarely"],1,"“Chronically underserved” means underserved over a long period."],
+["What is the author’s tone?",["Dismissive","Alarmist","Celebratory","Balanced and analytical"],3,"The author presents critics and supporters before concluding."],
+["Which is NOT supported by the passage?",["Informal lenders charge steep interest","Guarantees compensate lenders for part of a default","Informal lenders charge lower rates than banks","Critics fear weaker lending discipline"],2,"The passage says informal lenders charge steep rates, so the claim is the opposite of the text."]]},
+{t:"Digital banking and fraud",x:"The rapid shift to digital banking has made transactions faster and cheaper, but it has also created new avenues for fraud. Criminals increasingly rely not on breaking into systems but on deceiving customers into revealing passwords or one-time codes. Technical safeguards, however sophisticated, are of little use when a customer willingly shares credentials. Consequently, many banks now invest as much in awareness campaigns as in security software. Yet awareness alone is insufficient, as scammers continually refine their tactics. A durable solution, experts suggest, will combine better technology, regular customer education and swift mechanisms for reporting and reversing fraudulent transactions.",
+q:[["What is the central message of the passage?",["Digital banking should be abandoned","Fraud prevention needs technology, education and quick redress together","Only software can stop fraud","Customers are solely to blame"],1,"The final sentence states the combined solution."],
+["Why are technical safeguards of limited use against some fraud?",["They are too expensive","Customers may voluntarily share their credentials","Banks do not install them","They slow down transactions"],1,"Stated in the third sentence."],
+["Which is closest in meaning to “avenues”?",["Roads","Obstacles","Ways","Penalties"],2,"“New avenues for fraud” means new routes or ways."],
+["What can be inferred from the passage?",["Technology has made fraud impossible","Customer behaviour is a major weak link in security","Awareness campaigns have ended fraud","Banks have stopped investing in software"],1,"Banks spending on awareness implies the human factor is a key weakness."]]}
+];
+$("psel").innerHTML=PS.map((p,i)=>`<option value="${i}">${p.t}</option>`).join("");
+let cp,qi=0,sc=0,t0=0,iv;
+function bestKey(){return "rc-best-"+$("psel").value}
+function showBest(){const b=lsGet(bestKey());$("best").textContent=b?`Best: ${b}`:""}
+$("psel").onchange=showBest;showBest();
+function startP(){cp=PS[+$("psel").value];qi=0;sc=0;t0=Date.now();clearInterval(iv);
+ iv=setInterval(()=>{const s=Math.floor((Date.now()-t0)/1000);$("tm").textContent=`${Math.floor(s/60)}:${String(s%60).padStart(2,"0")}`},500);
+ drawQ()}
+function drawQ(){
+ if(qi>=cp.q.length){clearInterval(iv);const r=`${sc}/${cp.q.length}`,s=Math.floor((Date.now()-t0)/1000);const b=lsGet(bestKey());if(!b||sc>parseInt(b))lsSet(bestKey(),r);showBest();
+  $("pbox").innerHTML=`<div class="pass">${cp.x}</div><div class="card"><h2>Score: ${r} in ${Math.floor(s/60)}m ${s%60}s</h2><p>${sc===cp.q.length?"Perfect. Try the next passage faster.":"Re-read the lines behind each wrong answer and note why the trap worked."}</p></div>`;return}
+ const q=cp.q[qi];
+ $("pbox").innerHTML=`<div class="pass">${cp.x}</div><div class="card"><span class="tag">Q${qi+1} of ${cp.q.length}</span><p>${q[0]}</p>${q[1].map((o,k)=>`<button class="opt" data-k="${k}">${o}</button>`).join("")}<div id="ex"></div></div>`;
+ document.querySelectorAll(".opt").forEach(b=>b.onclick=()=>pick(+b.dataset.k))}
+function pick(k){const q=cp.q[qi],bs=document.querySelectorAll(".opt");if(bs[0].disabled)return;
+ bs.forEach((b,j)=>{b.disabled=true;if(j===q[2])b.classList.add("ok");else if(j===k)b.classList.add("bad")});
+ if(k===q[2])sc++;
+ $("ex").innerHTML=`<div class="exp">${q[3]}</div><button class="btn" onclick="qi++;drawQ()">${qi+1<cp.q.length?"Next":"See score"}</button>`}
+
+const H=["Skim-read one editorial (10 minutes)","Solve one timed RC passage (8–10 minutes)","Review every wrong answer and find the trap","Learn 5 new words from your reading","Write a two-line summary of one article"];
+let done=new Set();try{done=new Set(JSON.parse(lsGet("rc-habit")||"[]"))}catch(e){}
+function drawPlan(){$("pl").innerHTML=H.map((h,i)=>`<label class="ck"><input type="checkbox" ${done.has(i)?"checked":""} onchange="tog(${i})"> ${h}</label>`).join("");
+ $("pbar").style.width=(done.size/H.length*100)+"%";$("ptxt").textContent=`${done.size} of ${H.length} done today`}
+function tog(i){done.has(i)?done.delete(i):done.add(i);lsSet("rc-habit",JSON.stringify([...done]));drawPlan()}
+function resetPlan(){done=new Set();lsSet("rc-habit","[]");drawPlan()}
+drawPlan();
+
+function esc(s){const d=document.createElement('div');d.textContent=s;return d.innerHTML}
+function load(k){try{return JSON.parse(lsGet(k)||'[]')}catch(e){return[]}}
+let ED=load('rc-ed'),TP=load('rc-tips');
+function drawEd(){$('ed-list').innerHTML=ED.map((e,i)=>`<div class="card entry"><button class="x" onclick="delEd(${i})" aria-label="Delete">✕</button><b>${esc(e.t)}</b> <span class="note">${esc(e.d)}</span><p>${esc(e.s)}</p><span class="tag">${esc(e.tone)}</span>${e.w?`<p class="note">Words: ${esc(e.w)}</p>`:''}</div>`).join('')}
+function addEd(){const t=$('ed-t').value.trim(),s=$('ed-s').value.trim();if(!t&&!s)return;ED.unshift({t:t||'Untitled',s,tone:$('ed-tone').value,w:$('ed-w').value.trim(),d:new Date().toLocaleDateString()});lsSet('rc-ed',JSON.stringify(ED));$('ed-t').value=$('ed-s').value=$('ed-w').value='';drawEd()}
+function delEd(i){ED.splice(i,1);lsSet('rc-ed',JSON.stringify(ED));drawEd()}
+function drawTp(){$('tp-list').innerHTML=TP.map((e,i)=>`<div class="card entry"><button class="x" onclick="delTp(${i})" aria-label="Delete">✕</button><span class="tag">${esc(e.c)}</span><p>${esc(e.t)}</p></div>`).join('')||'<p class="note">Abhi koi tip nahi hai. Upar likhkar add karo.</p>'}
+function addTip(){const t=$('tp-t').value.trim();if(!t)return;TP.unshift({c:$('tp-c').value,t});lsSet('rc-tips',JSON.stringify(TP));$('tp-t').value='';drawTp()}
+function delTp(i){TP.splice(i,1);lsSet('rc-tips',JSON.stringify(TP));drawTp()}
+const W=['Week 1: Accuracy pe focus, 1 RC rozana (10 min), time ki chinta nahi','Week 2: Time 8 min, har galat answer ka trap likho','Week 3: Time 6 min, rozana 2 RC','Week 4: Time 5 min, mock tests ke saath'];
+let wd=new Set(load('rc-wk'));
+function drawWk(){$('wk').innerHTML=W.map((w,i)=>`<label class="ck"><input type="checkbox" ${wd.has(i)?'checked':''} onchange="togWk(${i})"> ${w}</label>`).join('');$('wbar').style.width=(wd.size/W.length*100)+'%';$('wtxt').textContent=`${wd.size} of ${W.length} weeks done`}
+function togWk(i){wd.has(i)?wd.delete(i):wd.add(i);lsSet('rc-wk',JSON.stringify([...wd]));drawWk()}
+function resetWk(){wd=new Set();lsSet('rc-wk','[]');drawWk()}
+drawEd();drawTp();drawWk();
+
+function key(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+let DS=new Set(load('rc-days'));
+function streakNow(){const d=new Date();if(!DS.has(key(d)))d.setDate(d.getDate()-1);let n=0;while(DS.has(key(d))){n++;d.setDate(d.getDate()-1)}return n}
+function streakBest(){const a=[...DS].sort();let b=0,c=0,p=null;for(const k of a){const t=new Date(k+'T00:00:00');c=(p&&Math.round((t-p)/864e5)===1)?c+1:1;if(c>b)b=c;p=t}return b}
+function drawDays(){
+ const today=new Date(),tk=key(today),start=new Date();start.setDate(start.getDate()-34);
+ let h=['M','T','W','T','F','S','S'].map(x=>`<div>${x}</div>`).join('');
+ h+='<span></span>'.repeat((start.getDay()+6)%7);
+ for(let i=0;i<35;i++){const d=new Date(start);d.setDate(start.getDate()+i);const k=key(d);h+=`<button class="${DS.has(k)?'d':''} ${k===tk?'t':''}" onclick="togDay('${k}')" aria-label="${k}">${d.getDate()}</button>`}
+ $('cal').innerHTML=h;
+ const n=streakNow();$('s-now').textContent=n;$('s-best').textContent=streakBest();$('s-tot').textContent=DS.size;
+ $('s-btn').textContent=DS.has(tk)?'Aaj ho gaya ✓ (tap karke hatao)':'Aaj complete ✓';
+ $('s-msg').textContent=n===0?'Aaj se shuru karo. Ek din bhi count hota hai.':n<7?`${n} din ho gaye. 7 din tak pahuncho, habit banne lagti hai.`:n<21?`${n} din ki streak. Bahut badhiya, ab ise todna nahi hai.`:`${n} din ki streak. Ye asli consistency hai.`}
+function togDay(k){DS.has(k)?DS.delete(k):DS.add(k);lsSet('rc-days',JSON.stringify([...DS]));drawDays()}
+function resetDays(){if(!confirm('Poora tracker reset karna hai?'))return;DS=new Set();lsSet('rc-days','[]');drawDays()}
+drawDays();
+</script></body></html>
