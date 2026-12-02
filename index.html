@@ -1,8 +1,419 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bank Exam English Prep</title>
-<style>body{font:17px/1.6 Georgia,serif;max-width:640px;margin:40px auto;padding:0 18px;background:#faf8f4;color:#1d2433}a{display:block;background:#fff;border:1px solid #e2ddd2;border-radius:12px;padding:16px;margin:12px 0;color:#0b5cab;text-decoration:none;font-weight:700}small{display:block;color:#5d6678;font-weight:400}@media(prefers-color-scheme:dark){body{background:#12161f;color:#e8ebf2}a{background:#1a2030;border-color:#2c3550;color:#6db2f5}small{color:#9aa4b8}}</style></head>
-<body><h1>Bank Exam English Prep</h1>
-<a href="banking-rc/">Banking RC Mastery<small>Timed RC practice, editorial notebook, tips, streak tracker</small></a>
-<a href="sbi-po-english/">SBI PO English Mastery<small>Syllabus, practice quiz, rules, vocab, 30-day plan</small></a>
-</body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bank Exam English Prep · Target Full Score</title>
+<meta name="description" content="Banking RC and SBI PO English practice, daily motivational quotes, and a tracker that shows exactly where your study time is being wasted.">
+<meta name="theme-color" content="#0e1020">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,800;1,9..144,400;1,9..144,600&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0e1020;--ink2:#161a31;--panel:#1b2040;--line:#2c3260;
+  --paper:#f5efe2;--mut:#a7acc9;--gold:#ffb23f;--gold2:#ffd27f;--coral:#ff6b5b;--mint:#54d6a2;
+  --disp:"Fraunces",Georgia,"Times New Roman",serif;--ui:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--paper);font:16px/1.6 var(--ui);min-height:100vh;overflow-x:hidden;
+  padding:env(safe-area-inset-top,0) env(safe-area-inset-right,0) env(safe-area-inset-bottom,0) env(safe-area-inset-left,0)}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+  background:radial-gradient(60vw 50vh at 85% -10%,rgba(255,178,63,.20),transparent 60%),
+             radial-gradient(50vw 50vh at -10% 40%,rgba(255,107,91,.12),transparent 60%),
+             radial-gradient(40vw 40vh at 60% 110%,rgba(84,214,162,.10),transparent 60%)}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.06;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.wrap{position:relative;z-index:1;max-width:1080px;margin:0 auto;padding:0 22px}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+
+/* top bar */
+.top{display:flex;justify-content:space-between;align-items:center;padding:22px 0 8px;gap:12px;flex-wrap:wrap}
+.brand{font:800 .95rem var(--ui);letter-spacing:.14em;text-transform:uppercase;display:flex;align-items:center;gap:10px}
+.brand i{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:9px;background:var(--gold);color:var(--ink);font:800 .9rem var(--disp);font-style:normal}
+.count{font:600 .85rem var(--ui);color:var(--mut);display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:999px;padding:6px 8px 6px 14px}
+.count b{color:var(--gold2);font-weight:800}
+.count input{background:var(--ink2);border:1px solid var(--line);color:var(--paper);border-radius:999px;padding:4px 10px;font:600 .8rem var(--ui);color-scheme:dark}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:38px;align-items:center;padding:42px 0 30px;position:relative}
+.hundred{position:absolute;right:-30px;top:-10px;font:800 clamp(10rem,26vw,22rem)/1 var(--disp);color:transparent;-webkit-text-stroke:1.5px rgba(255,178,63,.16);pointer-events:none;user-select:none;letter-spacing:-.04em}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font:800 .74rem var(--ui);letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.eyebrow:before{content:"";width:28px;height:2px;background:var(--gold)}
+h1{font:800 clamp(2.4rem,5.6vw,4.3rem)/1.02 var(--disp);letter-spacing:-.02em;margin:14px 0 16px}
+h1 em{font-style:italic;font-weight:400;color:var(--gold2)}
+h1 .strike{position:relative;color:var(--mut);font-weight:500}
+h1 .strike:after{content:"";position:absolute;left:-2%;right:-2%;top:55%;height:5px;background:var(--coral);transform:rotate(-3deg) scaleX(0);transform-origin:left;animation:strike .7s .9s cubic-bezier(.7,0,.2,1) forwards;border-radius:3px}
+@keyframes strike{to{transform:rotate(-3deg) scaleX(1)}}
+.lede{color:var(--mut);font-size:1.06rem;max-width:520px;margin:0 0 24px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;text-decoration:none;font:800 .92rem var(--ui);padding:13px 20px;border-radius:12px;transition:transform .18s ease,box-shadow .18s ease,background .18s}
+.btn.pri{background:var(--gold);color:var(--ink);box-shadow:0 8px 0 -2px #b97411}
+.btn.pri:hover{transform:translateY(-2px);box-shadow:0 10px 0 -2px #b97411}
+.btn.pri:active{transform:translateY(4px);box-shadow:0 3px 0 -2px #b97411}
+.btn.ghost{background:transparent;border:1.5px solid var(--line);color:var(--paper)}
+.btn.ghost:hover{border-color:var(--gold);color:var(--gold2)}
+
+/* quote card */
+.qcard{position:relative;background:linear-gradient(160deg,#fff8e8,#f3e6c7);color:#231a0b;border-radius:22px;padding:34px 30px 22px;transform:rotate(1.6deg);
+  box-shadow:0 30px 60px -20px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.4) inset}
+.qcard:before{content:"";position:absolute;top:-12px;left:42%;width:90px;height:26px;background:rgba(255,210,127,.75);transform:rotate(-4deg);border-radius:3px;box-shadow:0 2px 6px rgba(0,0,0,.15)}
+.qcard .mark{font:800 5rem/0.6 var(--disp);color:var(--coral);display:block;height:34px}
+.qcard blockquote{margin:0;min-height:8.2em;display:flex;flex-direction:column;justify-content:center;transition:opacity .4s ease,transform .4s ease}
+.qcard blockquote.out{opacity:0;transform:translateY(8px)}
+.qcard p{font:italic 600 clamp(1.25rem,2.3vw,1.6rem)/1.32 var(--disp);margin:0}
+.qcard cite{display:block;margin-top:14px;font:800 .74rem var(--ui);letter-spacing:.14em;text-transform:uppercase;font-style:normal;color:#8a5a12}
+.qctl{display:flex;align-items:center;gap:10px;margin-top:18px;padding-top:14px;border-top:1px dashed rgba(35,26,11,.25)}
+.qctl button{width:36px;height:36px;border-radius:50%;border:1.5px solid rgba(35,26,11,.25);background:transparent;cursor:pointer;color:#231a0b;font-weight:800;transition:background .15s}
+.qctl button:hover{background:rgba(35,26,11,.08)}
+.qprog{flex:1;height:4px;background:rgba(35,26,11,.12);border-radius:4px;overflow:hidden}
+.qprog i{display:block;height:100%;width:100%;background:var(--coral);transform-origin:left;transform:scaleX(0)}
+.qprog i.run{animation:qp 12s linear forwards}
+@keyframes qp{to{transform:scaleX(1)}}
+.qn{font:800 .72rem var(--ui);color:#8a5a12;min-width:44px;text-align:right}
+
+/* ticker */
+.ticker{border-block:1px solid var(--line);overflow:hidden;white-space:nowrap;margin:28px 0 6px;background:rgba(255,178,63,.04)}
+.ticker div{display:inline-block;padding:12px 0;animation:tick 60s linear infinite;font:500 italic 1.05rem var(--disp);color:var(--mut)}
+.ticker span{margin:0 26px}.ticker span:before{content:"✦";color:var(--gold);margin-right:26px;font-style:normal}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+/* section heads */
+.sh{display:flex;align-items:end;justify-content:space-between;gap:16px;margin:64px 0 22px;flex-wrap:wrap}
+.sh h2{font:800 clamp(1.8rem,3.6vw,2.6rem)/1.05 var(--disp);margin:6px 0 0;letter-spacing:-.01em}
+.sh h2 em{font-style:italic;font-weight:400;color:var(--coral)}
+.sh p{color:var(--mut);margin:0;max-width:380px}
+
+/* courses */
+.courses{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.course{position:relative;display:block;text-decoration:none;border-radius:20px;padding:26px 26px 24px;background:var(--panel);border:1px solid var(--line);overflow:hidden;transition:transform .25s ease,border-color .25s}
+.course:hover{transform:translateY(-4px);border-color:var(--gold)}
+.course .num{position:absolute;right:18px;top:6px;font:800 5.5rem/1 var(--disp);color:rgba(255,255,255,.05)}
+.course .ic{width:50px;height:50px;border-radius:14px;display:grid;place-items:center;font-size:1.5rem;margin-bottom:16px}
+.course.rc .ic{background:rgba(84,214,162,.15)}.course.po .ic{background:rgba(255,178,63,.15)}
+.course h3{font:800 1.5rem/1.15 var(--disp);margin:0 0 8px}
+.course p{color:var(--mut);margin:0 0 16px;font-size:.95rem}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font:700 .72rem var(--ui);padding:4px 10px;border-radius:999px;border:1px solid var(--line);color:var(--paper)}
+.course .go{display:inline-flex;margin-top:20px;font:800 .85rem var(--ui);color:var(--gold2);gap:6px;align-items:center}
+.course:hover .go b{transform:translateX(4px)}.course .go b{transition:transform .2s}
+
+/* time section */
+.tgrid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:22px}
+.panel h3{font:800 1.15rem var(--disp);margin:0 0 4px}
+.panel .hint{color:var(--mut);font-size:.85rem;margin:0 0 14px}
+.span2{grid-column:1/-1}
+
+.day{display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:center}
+.ring{--p:0;width:130px;height:130px;border-radius:50%;display:grid;place-items:center;
+  background:conic-gradient(var(--coral) calc(var(--p)*1%),rgba(255,255,255,.07) 0)}
+.ring div{width:104px;height:104px;border-radius:50%;background:var(--panel);display:grid;place-items:center;text-align:center;line-height:1.1}
+.ring b{font:800 1.7rem var(--disp)}.ring small{font-size:.68rem;color:var(--mut);letter-spacing:.08em;text-transform:uppercase}
+.daytxt .big{font:800 1.45rem/1.2 var(--disp);margin:0 0 6px}
+.daytxt .big span{color:var(--gold2)}
+.daytxt p{margin:0;color:var(--mut);font-size:.92rem}
+
+.cats{display:grid;gap:10px}
+.cat{display:grid;grid-template-columns:34px 1fr auto;align-items:center;gap:10px;padding:10px 12px;border-radius:14px;background:var(--ink2);border:1px solid var(--line)}
+.cat .e{font-size:1.25rem;text-align:center}
+.cat .n{font-weight:800;font-size:.92rem;line-height:1.2}.cat .n small{display:block;color:var(--mut);font-weight:600;font-size:.76rem}
+.cat .b{display:flex;gap:6px}
+.cat .b button{border:1px solid var(--line);background:transparent;border-radius:9px;padding:6px 9px;font:800 .76rem var(--ui);cursor:pointer;transition:background .15s,border-color .15s}
+.cat .b button:hover{border-color:var(--c);background:color-mix(in srgb,var(--c) 18%,transparent)}
+.cat .b button:active{transform:scale(.94)}
+.cat .b button.m{color:var(--mut)}
+
+.stack{display:flex;height:22px;border-radius:999px;overflow:hidden;background:rgba(255,255,255,.06);margin:6px 0 12px}
+.stack i{display:block;height:100%;transition:flex-grow .5s ease}
+.legend{display:flex;flex-wrap:wrap;gap:8px 14px;font-size:.8rem;color:var(--mut);margin-bottom:14px}
+.legend span:before{content:"";display:inline-block;width:9px;height:9px;border-radius:3px;background:var(--c);margin-right:6px}
+.verdict{border-radius:14px;padding:14px 16px;background:rgba(255,107,91,.1);border:1px solid rgba(255,107,91,.35)}
+.verdict.good{background:rgba(84,214,162,.1);border-color:rgba(84,214,162,.35)}
+.verdict.empty{background:rgba(255,255,255,.04);border-color:var(--line)}
+.verdict b{font:800 1.08rem var(--disp);display:block;margin-bottom:4px}
+.verdict p{margin:0;font-size:.9rem;color:var(--paper)}
+.verdict ul{margin:8px 0 0;padding-left:18px;font-size:.88rem;color:var(--mut)}
+.nums{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
+.nums div{background:var(--ink2);border:1px solid var(--line);border-radius:14px;padding:12px}
+.nums small{display:block;color:var(--mut);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;font-weight:800}
+.nums b{font:800 1.6rem var(--disp)}
+.nums .s b{color:var(--mint)}.nums .w b{color:var(--coral)}
+
+.focus{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.clock{font:800 clamp(2.6rem,7vw,3.8rem)/1 var(--disp);letter-spacing:-.02em;font-variant-numeric:tabular-nums;min-width:4.3ch}
+.focus .ctl{display:flex;gap:8px;flex-wrap:wrap}
+.seg{display:flex;gap:6px;margin-bottom:12px}
+.seg button{border:1px solid var(--line);background:transparent;border-radius:999px;padding:5px 12px;font:800 .78rem var(--ui);cursor:pointer}
+.seg button.on{background:var(--gold);color:var(--ink);border-color:var(--gold)}
+
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;align-items:end;height:150px;margin-top:8px}
+.week .col{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;gap:6px}
+.week .bars{display:flex;gap:3px;align-items:flex-end;height:110px;width:100%;justify-content:center}
+.week .bars i{width:42%;max-width:18px;border-radius:5px 5px 2px 2px;min-height:3px}
+.week .bars .s{background:var(--mint)}.week .bars .w{background:var(--coral)}
+.week small{font-size:.72rem;color:var(--mut);font-weight:800}
+.week .col.t small{color:var(--gold2)}
+
+.reset{background:none;border:0;color:var(--mut);font:700 .8rem var(--ui);cursor:pointer;text-decoration:underline;padding:0;margin-top:12px}
+
+footer{margin:70px 0 0;padding:28px 0 40px;border-top:1px solid var(--line);color:var(--mut);font-size:.85rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer em{font-family:var(--disp);color:var(--paper)}
+
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,30px);opacity:0;background:var(--gold);color:var(--ink);font:800 .88rem var(--ui);padding:11px 18px;border-radius:12px;z-index:9;transition:.3s ease;pointer-events:none;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.toast.on{transform:translate(-50%,0);opacity:1}
+
+/* load reveal */
+.rv{opacity:0;transform:translateY(18px);animation:rv .8s cubic-bezier(.2,.7,.2,1) forwards}
+.d1{animation-delay:.08s}.d2{animation-delay:.2s}.d3{animation-delay:.34s}.d4{animation-delay:.5s}
+@keyframes rv{to{opacity:1;transform:none}}
+.io{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.io.in{opacity:1;transform:none}
+
+@media (max-width:860px){
+  .hero{grid-template-columns:1fr;padding-top:26px}
+  .qcard{transform:rotate(0)}
+  .courses,.tgrid{grid-template-columns:1fr}
+  .hundred{right:-20px;top:auto;bottom:40%}
+}
+@media (max-width:480px){
+  .day{grid-template-columns:1fr;justify-items:center;text-align:center}
+  .cat{grid-template-columns:28px 1fr}.cat .b{grid-column:1/-1}
+  .cat .b button{flex:1}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition:none!important}
+  .rv,.io{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="top rv">
+    <div class="brand"><i>E</i>English Easy</div>
+    <label class="count" id="countWrap"><span id="countTxt">Exam date set karo</span><input type="date" id="examDate" aria-label="Exam date"></label>
+  </div>
+
+  <section class="hero">
+    <div class="hundred" aria-hidden="true">100</div>
+    <div>
+      <div class="eyebrow rv d1">Bank Exam English · Target: Full Score</div>
+      <h1 class="rv d2">Full marks in English is a <em>habit</em>, not a <span class="strike">miracle</span>.</h1>
+      <p class="lede rv d3">Daily RC practice, grammar rules, vocab and a 30-day plan for SBI, IBPS and RBI. Aur neeche dekho, aaj ka time <b style="color:var(--coral)">kahan barbaad ho raha hai</b>.</p>
+      <div class="cta rv d4">
+        <a class="btn pri" href="#courses">Start practising →</a>
+        <a class="btn ghost" href="#time">⏱ Time check karo</a>
+      </div>
+    </div>
+
+    <figure class="qcard rv d3" style="margin:0" aria-live="polite">
+      <span class="mark" aria-hidden="true">“</span>
+      <blockquote id="qb"><p id="qt"></p><cite id="qa"></cite></blockquote>
+      <div class="qctl">
+        <button id="qprev" aria-label="Previous quote">←</button>
+        <button id="qnext" aria-label="Next quote">→</button>
+        <div class="qprog"><i id="qbar"></i></div>
+        <span class="qn" id="qn"></span>
+      </div>
+    </figure>
+  </section>
+
+  <div class="ticker" aria-hidden="true"><div id="tick"></div></div>
+
+  <div class="sh io" id="courses">
+    <div><div class="eyebrow">Practice zone</div><h2>Pick your <em>battlefield</em>.</h2></div>
+    <p>Both sites save your progress, notes and streaks in this browser. No login needed.</p>
+  </div>
+  <div class="courses">
+    <a class="course rc io" href="banking-rc/">
+      <span class="num">01</span>
+      <div class="ic">📰</div>
+      <h3>Banking RC Mastery</h3>
+      <p>Timed reading comprehension, an editorial notebook, smart tips and a daily streak tracker.</p>
+      <div class="chips"><span>Timed RC</span><span>Editorial notes</span><span>Streak</span></div>
+      <span class="go">Open RC practice <b>→</b></span>
+    </a>
+    <a class="course po io" href="sbi-po-english/">
+      <span class="num">02</span>
+      <div class="ic">🎯</div>
+      <h3>SBI PO English Mastery</h3>
+      <p>Full syllabus map, PYQ-pattern quiz, grammar rules, vocab flashcards and a 30-day plan.</p>
+      <div class="chips"><span>Syllabus</span><span>Quiz</span><span>Vocab</span><span>30-day plan</span></div>
+      <span class="go">Open SBI PO prep <b>→</b></span>
+    </a>
+  </div>
+
+  <div class="sh io" id="time">
+    <div><div class="eyebrow">Reality check</div><h2>Time <em>kahan barbaad</em> ho raha hai?</h2></div>
+    <p>Har distraction ka time yahan daalo. Sach dikhega, aur wahi sach marks badhayega.</p>
+  </div>
+
+  <div class="tgrid">
+    <div class="panel span2 io">
+      <div class="day">
+        <div class="ring" id="ring"><div><span><b id="ringPct">0%</b><br><small>day gone</small></span></div></div>
+        <div class="daytxt">
+          <p class="big" id="dayBig"></p>
+          <p id="daySub"></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel io">
+      <h3>Aaj ka time log</h3>
+      <p class="hint">Jitna time gaya, utna tap karo. Saved automatically for today.</p>
+      <div class="cats" id="cats"></div>
+    </div>
+
+    <div class="panel io">
+      <h3>Aaj ka hisaab</h3>
+      <p class="hint">Study vs. time-waste, minute by minute.</p>
+      <div class="nums"><div class="s"><small>Study</small><b id="nS">0m</b></div><div class="w"><small>Wasted</small><b id="nW">0m</b></div></div>
+      <div class="stack" id="stack"></div>
+      <div class="legend" id="legend"></div>
+      <div class="verdict empty" id="verdict"></div>
+      <button class="reset" id="resetDay">Reset today's log</button>
+    </div>
+
+    <div class="panel io">
+      <h3>Focus timer</h3>
+      <p class="hint">Phone door rakho. Timer khatam hote hi time "English study" mein add ho jayega.</p>
+      <div class="seg" id="seg"><button data-m="25" class="on">25 min</button><button data-m="45">45 min</button><button data-m="60">60 min</button></div>
+      <div class="focus">
+        <div class="clock" id="clock">25:00</div>
+        <div class="ctl"><button class="btn pri" id="fStart">▶ Start</button><button class="btn ghost" id="fReset">Reset</button></div>
+      </div>
+    </div>
+
+    <div class="panel io">
+      <h3>Pichle 7 din</h3>
+      <p class="hint"><span style="color:var(--mint)">■</span> Study &nbsp; <span style="color:var(--coral)">■</span> Wasted</p>
+      <div class="week" id="week"></div>
+    </div>
+  </div>
+
+  <footer>
+    <span><em>“Aaj ka 1 ghanta = exam ke 5 marks.”</em></span>
+    <span>Made for bank exam aspirants · Progress stays in your browser</span>
+  </footer>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="assets/quotes.js"></script>
+<script>
+(function(){
+var $=function(id){return document.getElementById(id)};
+function lsGet(k){try{return localStorage.getItem(k)}catch(e){return null}}
+function lsSet(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+function lsDel(k){try{localStorage.removeItem(k)}catch(e){}}
+function toast(t){var el=$("toast");el.textContent=t;el.classList.add("on");clearTimeout(toast.t);toast.t=setTimeout(function(){el.classList.remove("on")},2200)}
+function fmt(m){m=Math.round(m);var h=Math.floor(m/60),r=m%60;return h?(h+"h"+(r?" "+r+"m":"")):r+"m"}
+
+/* ---------- Quotes ---------- */
+var Q=window.EEQuotes,qi=Q.dayIndex(),qTimer;
+function showQ(anim){
+  var b=$("qb"),q=Q.pick(qi);
+  var put=function(){$("qt").textContent=q[0];$("qa").textContent="— "+q[1];$("qn").textContent=(((qi%Q.list.length)+Q.list.length)%Q.list.length+1)+"/"+Q.list.length;b.classList.remove("out")};
+  if(anim){b.classList.add("out");setTimeout(put,380)}else put();
+  var bar=$("qbar");bar.classList.remove("run");void bar.offsetWidth;bar.classList.add("run");
+  clearTimeout(qTimer);qTimer=setTimeout(function(){qi++;showQ(true)},12000);
+}
+$("qnext").onclick=function(){qi++;showQ(true)};
+$("qprev").onclick=function(){qi--;showQ(true)};
+showQ(false);
+var tq=Q.list.filter(function(q){return q[0].length<75});
+tq.concat(tq).forEach(function(q){var s=document.createElement("span");s.textContent=q[0];$("tick").appendChild(s)});
+
+/* ---------- Exam countdown ---------- */
+function renderCount(){
+  var v=lsGet("ee_exam"),t=$("countTxt");
+  if(v){$("examDate").value=v;
+    var d=Math.ceil((new Date(v+"T00:00:00")-new Date(new Date().toDateString()))/864e5);
+    t.innerHTML=d>0?"<b>"+d+"</b> din bache · har din count karo":d===0?"<b>Aaj exam hai!</b> Best of luck":"Exam ho gaya · naya date set karo";
+  } else t.textContent="Exam date set karo →";
+}
+$("examDate").onchange=function(){if(this.value)lsSet("ee_exam",this.value);else lsDel("ee_exam");renderCount()};
+renderCount();
+
+/* ---------- Day clock ---------- */
+function renderDay(){
+  var n=new Date(),start=new Date(n.getFullYear(),n.getMonth(),n.getDate()),ms=n-start,p=ms/864e5;
+  var left=Math.round((864e5-ms)/6e4),awakeLeft=Math.max(0,(23*60)-Math.round(ms/6e4));
+  $("ring").style.setProperty("--p",(p*100).toFixed(1));
+  $("ringPct").textContent=Math.floor(p*100)+"%";
+  $("dayBig").innerHTML="Aaj ke <span>"+fmt(ms/6e4)+"</span> beet chuke. Bas <span>"+fmt(left)+"</span> bache hain.";
+  var rc=Math.floor(awakeLeft/10);
+  $("daySub").textContent=awakeLeft>30
+    ? "Raat 11 baje tak "+fmt(awakeLeft)+" hain. Itne mein "+rc+" RC passages solve ho sakte hain. Kitne karoge?"
+    : "Din almost khatam. Kal ka plan abhi likh lo, aur 10 vocab words revise karke so jao.";
+}
+renderDay();setInterval(renderDay,30000);
+
+/* ---------- Time log ---------- */
+var CATS=[
+  {k:"study",e:"📚",n:"English study",s:"RC, grammar, vocab, mocks",c:"#54d6a2",good:1},
+  {k:"reels",e:"📱",n:"Reels / social media",s:"Instagram, Shorts, Snapchat",c:"#ff6b5b"},
+  {k:"ott",e:"📺",n:"YouTube / OTT",s:"Non-study videos, series",c:"#ff9a5b"},
+  {k:"chat",e:"💬",n:"Chatting / gossip",s:"WhatsApp, calls, hangouts",c:"#ffb23f"},
+  {k:"idle",e:"😴",n:"Idle / overthinking",s:"Extra naps, 'bas 5 min aur'",c:"#b48cff"},
+  {k:"game",e:"🎮",n:"Gaming",s:"Mobile & PC games",c:"#5bb8ff"}
+];
+function dkey(d){d=d||new Date();return d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2)}
+function load(k){try{return JSON.parse(lsGet("ee_time_"+(k||dkey())))||{}}catch(e){return {}}}
+function save(o){lsSet("ee_time_"+dkey(),JSON.stringify(o))}
+function add(k,m){var o=load();o[k]=Math.max(0,(o[k]||0)+m);save(o);renderLog();renderWeek()}
+
+$("cats").innerHTML=CATS.map(function(c){return '<div class="cat" style="--c:'+c.c+'"><span class="e">'+c.e+'</span><span class="n">'+c.n+'<small id="v_'+c.k+'">0m today</small></span><span class="b"><button class="m" data-k="'+c.k+'" data-m="-15" aria-label="Remove 15 minutes from '+c.n+'">−15</button><button data-k="'+c.k+'" data-m="15">+15m</button><button data-k="'+c.k+'" data-m="30">+30m</button><button data-k="'+c.k+'" data-m="60">+1h</button></span></div>'}).join("");
+$("cats").addEventListener("click",function(e){var b=e.target.closest("button[data-k]");if(!b)return;add(b.dataset.k,+b.dataset.m)});
+
+function renderLog(){
+  var o=load(),study=o.study||0,waste=0,top=null;
+  CATS.forEach(function(c){var v=o[c.k]||0;$("v_"+c.k).textContent=fmt(v)+" today";if(!c.good){waste+=v;if(v&&(!top||v>(o[top.k]||0)))top=c}});
+  $("nS").textContent=fmt(study);$("nW").textContent=fmt(waste);
+  var tot=study+waste;
+  $("stack").innerHTML=tot?CATS.filter(function(c){return o[c.k]}).map(function(c){return '<i title="'+c.n+': '+fmt(o[c.k])+'" style="flex-grow:'+o[c.k]+';background:'+c.c+'"></i>'}).join(""):"";
+  $("legend").innerHTML=CATS.filter(function(c){return o[c.k]}).map(function(c){return '<span style="--c:'+c.c+'">'+c.n+' '+Math.round(o[c.k]/tot*100)+'%</span>'}).join("");
+  var v=$("verdict");
+  if(!tot){v.className="verdict empty";v.innerHTML="<b>Abhi tak kuch log nahi kiya.</b><p>Left side se apna time add karo. Imaandari se, kyunki yeh sirf tumhare liye hai.</p>";return}
+  if(waste>study){
+    v.className="verdict";
+    v.innerHTML="<b>Sabse bada time chor: "+top.e+" "+top.n+" ("+fmt(o[top.k])+")</b><p>Aaj "+fmt(waste)+" barbaad hua. Itne time mein ho sakta tha:</p><ul><li>"+Math.floor(waste/10)+" RC passages (10 min each)</li><li>"+Math.floor(waste/6)+" cloze / error-spotting sets</li><li>"+Math.floor(waste/2)+" new vocab words with revision</li></ul>";
+  } else {
+    v.className="verdict good";
+    v.innerHTML="<b>Shabaash! Study is winning today 🔥</b><p>"+fmt(study)+" study vs "+fmt(waste)+" waste. "+(top?"Bas "+top.n.toLowerCase()+" pe thoda control aur.":"Zero waste so far, aise hi chalte raho.")+" Full score isi discipline se aata hai.</p>";
+  }
+}
+$("resetDay").onclick=function(){if(confirm("Reset today's time log?")){lsDel("ee_time_"+dkey());renderLog();renderWeek();toast("Today's log cleared")}};
+
+/* ---------- Week ---------- */
+function renderWeek(){
+  var days=[],max=60;
+  for(var i=6;i>=0;i--){var d=new Date();d.setDate(d.getDate()-i);var o=load(dkey(d)),s=o.study||0,w=0;CATS.forEach(function(c){if(!c.good)w+=o[c.k]||0});max=Math.max(max,s,w);days.push({d:d,s:s,w:w,t:i===0})}
+  $("week").innerHTML=days.map(function(x){return '<div class="col'+(x.t?" t":"")+'" title="Study '+fmt(x.s)+' · Wasted '+fmt(x.w)+'"><div class="bars"><i class="s" style="height:'+(x.s/max*100)+'%"></i><i class="w" style="height:'+(x.w/max*100)+'%"></i></div><small>'+(x.t?"Aaj":x.d.toLocaleDateString("en-IN",{weekday:"short"}))+'</small></div>'}).join("");
+}
+
+/* ---------- Focus timer ---------- */
+var dur=25,end=null,left=dur*60,iv=null;
+function draw(){var m=Math.floor(left/60),s=left%60;$("clock").textContent=("0"+m).slice(-2)+":"+("0"+s).slice(-2);document.title=end?("⏱ "+$("clock").textContent+" · Focus"):"Bank Exam English Prep · Target Full Score"}
+function tick(){left=Math.max(0,Math.round((end-Date.now())/1000));draw();if(left<=0){stop();add("study",dur);left=dur*60;draw();toast("🎉 "+dur+" min focus done! Study mein add ho gaya.");try{navigator.vibrate&&navigator.vibrate([200,100,200])}catch(e){}}}
+function stop(){clearInterval(iv);iv=null;end=null;$("fStart").textContent="▶ Start";draw()}
+$("fStart").onclick=function(){if(iv){stop();toast("Paused. Jaldi wapas aao!")}else{end=Date.now()+left*1000;iv=setInterval(tick,500);this.textContent="❚❚ Pause";draw()}};
+$("fReset").onclick=function(){stop();left=dur*60;draw()};
+$("seg").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;[].forEach.call(this.children,function(x){x.classList.toggle("on",x===b)});dur=+b.dataset.m;stop();left=dur*60;draw()});
+draw();
+
+renderLog();renderWeek();
+
+/* ---------- Scroll reveal ---------- */
+if("IntersectionObserver" in window){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});
+  [].forEach.call(document.querySelectorAll(".io"),function(el){io.observe(el)});
+} else [].forEach.call(document.querySelectorAll(".io"),function(el){el.classList.add("in")});
+})();
+</script>
+</body>
+</html>
